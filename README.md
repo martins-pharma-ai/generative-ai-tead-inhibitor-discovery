@@ -1,5 +1,5 @@
 # generative-ai-tead-inhibitor-discovery
-# Structure-Based Discovery and Generative AI-Assisted Optimisation of Natural Product-Derived TEAD1 Inhibitors
+# Structure-Based Discovery and Generative AI-Assisted Optimization of Natural Product-Derived TEAD1 Inhibitors
 
 ## Project Overview
 
