@@ -5,9 +5,9 @@
 
 ## Project Overview
 
-This project investigates natural-product-derived compounds targeting the palmitoylation-binding pocket of human Transcriptional Enhanced Associate Domain 1 (TEAD1), with malignant mesothelioma as the disease context.
+This project investigates natural product-derived compounds targeting the palmitoylation-binding pocket of human Transcriptional Enhanced Associate Domain 1 (TEAD1), with malignant mesothelioma as the disease context.
 
-The workflow integrates natural-product database curation, pharmacophore screening, molecular docking, MM/GBSA calculations, ADMET prediction and REINVENT4-assisted molecular optimisation.
+The workflow integrates natural product database curation, pharmacophore screening, molecular docking, MM/GBSA calculations, ADMET prediction and REINVENT4-assisted molecular optimization.
 
 The objective is to identify and computationally prioritise promising molecular scaffolds for further investigation as potential TEAD1 inhibitors.
 
