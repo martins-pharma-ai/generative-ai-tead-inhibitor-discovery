@@ -1,13 +1,13 @@
 
-# Structure-Based Discovery and REINVENT4-Assisted Optimisation of Natural Product-Derived TEAD1 Inhibitors
+# Structure-Based Discovery and REINVENT4-Assisted Optimization of Natural Product-Derived TEAD1 Inhibitors
 
-**Project status:** Pre-MD computational screening, analogue optimisation and preliminary ADMET evaluation completed. Molecular dynamics simulations remain pending.
+**Project status:** Pre-MD computational screening, analogue optimization and preliminary ADMET evaluation completed. Molecular dynamics simulations remain pending.
 
 ## Project Overview
 
 This project investigates natural-product-derived compounds targeting the palmitoylation-binding pocket of human Transcriptional Enhanced Associate Domain 1 (TEAD1), with malignant mesothelioma as the disease context.
 
-The workflow integrates natural-product database curation, structure-based pharmacophore screening, molecular docking, MM/GBSA calculations, ADMET prediction and REINVENT4-assisted molecular optimisation.
+The workflow integrates natural-product database curation, pharmacophore screening, molecular docking, MM/GBSA calculations, ADMET prediction and REINVENT4-assisted molecular optimisation.
 
 The objective is to identify and computationally prioritise promising molecular scaffolds for further investigation as potential TEAD1 inhibitors.
 
@@ -51,7 +51,7 @@ The initial screening workflow involved the LOTUS natural-product database and t
 
 Two parent compounds were prioritised for subsequent analogue generation.
 
-## REINVENT4 Analogue Generation and Optimisation
+## REINVENT4 Analogue Generation and Optimization
 
 REINVENT4 Mol2Mol was used to generate analogues from the two selected parent compounds.
 
@@ -111,7 +111,7 @@ The dataset contains predicted physicochemical, pharmacokinetic and toxicity-rel
 These predictions are computational estimates and require experimental validation.
 
 
-## Medicinal-Chemistry Interpretation of Parent–Analogue Optimisation
+## Medicinal-Chemistry Interpretation of Parent–Analogue Optimization
 
 The REINVENT4-assisted optimisation explored modifications to specific structural regions of the two parent compounds. The modifications involved changes in aromatic substitution patterns, hydroxylation, methoxy substitution, side-chain composition and, in some cases, the molecular scaffold itself.
 
