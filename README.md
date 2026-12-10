@@ -1,5 +1,5 @@
 
-# Structure-Based Discovery and REINVENT4-Assisted Optimization of Natural Product-Derived TEAD1 Inhibitors
+# Structure-Based Discovery and AI-Assisted Optimization of Natural Product-Derived TEAD1 Inhibitors
 
 **Project status:** Pre-MD computational screening, analogue optimization and preliminary ADMET evaluation completed. Molecular dynamics simulations remain pending.
 
