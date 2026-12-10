@@ -135,7 +135,7 @@ Although its Glide XP score (-12.877) was less favourable than that of the paren
 
 **Lead 2 Rank 16**
 
-The optimisation involved substantial modification of the aromatic substitution pattern. The catechol-rich aromatic region of the parent was replaced by a dimethyl-substituted phenyl group.
+The optimization involved substantial modification of the aromatic substitution pattern. The catechol-rich aromatic region of the parent was replaced by a dimethyl-substituted phenyl group.
 
 The other aromatic region was modified to incorporate a phenolic ring bearing a hydroxy-rich side chain. This introduced additional hydroxyl functionality and changed the distribution of polar groups across the molecule.
 
@@ -151,7 +151,7 @@ Its Glide XP score (-12.901) and MM/GBSA estimate (-66.53) were both less favour
 
 ### Overall Structure–Activity Relationship Observations
 
-The optimisation produced different structural outcomes across the two parent scaffolds.
+The optimization produced different structural outcomes across the two parent scaffolds.
 
 - Lead 1 Rank 2 explored catechol-to-monophenol modification while largely retaining the parent molecular framework.
 - Lead 1 Rank 24 involved acetyl removal and more substantial changes to scaffold connectivity and substituent arrangement.
@@ -196,7 +196,7 @@ The next planned phase is molecular dynamics simulation of the two prioritised p
 
 Where computational resources permit, subsequent analyses will include RMSD, RMSF, radius of gyration, hydrogen-bond occupancy and ligand–protein interaction stability.
 
-These analyses will help assess the stability of the predicted complexes and support further lead prioritisation.
+These analyses will help assess the stability of the predicted complexes and support further lead prioritization.
 
 ## Limitations
 
@@ -220,12 +220,12 @@ These analyses will help assess the stability of the predicted complexes and sup
 - REINVENT4
 - ADMETlab 3.0
 
-## Repository Organisation
+## Repository Organization
 
 - `data/` – Input data and ADMET prediction results.
 - `docs/` – Project documentation, computational workflow and SAR interpretation.
 - `results/` – Docking and MM/GBSA results.
-- `figures/` – Directory reserved for research figures and visualisations.
+- `figures/` – Directory reserved for research figures and visualizations.
 - `scripts/` – Python scripts for data processing and analysis.
 - `notebooks/` – Computational analysis notebooks.
 
