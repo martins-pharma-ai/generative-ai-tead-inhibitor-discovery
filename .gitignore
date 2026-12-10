@@ -218,3 +218,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Large LOTUS source datasets
+data/raw/LOTUS_DB_LATEST/
+data/raw/LOTUS_DB_LATEST.zip
+
+# Large prepared screening libraries
+data/processed/LOTUS_primary_screening_library.sdf
+data/processed/LOTUS_unique_molecular_descriptors.csv
+
+# Schrödinger Phase databases
+*.phdb/
+
+# Temporary and backup files
+README_old.md
+README_old.md.md
+*.tmp
+
+# Large intermediate screening libraries
+data/processed/LOTUS_excluded_relaxed_library.csv
+data/processed/LOTUS_primary_screening_library.*
+data/processed/rdkit_prepared/LOTUS_3D_batch_*.sdf
+data/processed/rdkit_prepared/LOTUS_3D_pilot_500.sdf
+
+# Phase pilot database
+data/processed/phase_database/LOTUS_TEAD01_PILOT.phdb/

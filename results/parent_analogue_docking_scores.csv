@@ -1,0 +1,7 @@
+Compound,Type,Glide_XP,MM_GBSA_kcal_mol,Delta_Glide_XP_vs_parent,Delta_MM_GBSA_vs_parent
+Lead 1 parent,Parent,-14.525,-68.14,,
+Lead 1 Rank 2,Analogue,-14.261,-68.14,0.264,0.0
+Lead 1 Rank 24,Analogue,-12.877,-81.4,1.648,-13.26
+Lead 2 parent,Parent,-13.899,-62.87,,
+Lead 2 Rank 16,Analogue,-15.677,-54.75,-1.778,8.12
+Lead 2 Rank 22,Analogue,-12.901,-66.53,0.998,3.66

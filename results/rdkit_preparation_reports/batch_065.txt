@@ -1,0 +1,6 @@
+Batch: 65
+Input records: 1000
+3D embedded: 999
+MMFF94s optimised: 998
+MMFF unavailable: 1
+Failed: 1

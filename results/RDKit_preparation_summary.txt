@@ -1,0 +1,21 @@
+
+RDKit 3D LIGAND PREPARATION SUMMARY
+===================================
+
+Total batches processed: 71
+
+Input records: 70250
+
+3D embedded: 70231
+
+MMFF94s optimised: 70208
+
+MMFF unavailable: 23
+
+Failed: 19
+
+3D embedding success rate: 99.97%
+
+MMFF94s optimisation rate: 99.94%
+
+Software: RDKit

@@ -1,0 +1,11 @@
+Molecule_1,Molecule_2,Tanimoto_Similarity
+Ethanol,Acetic acid,0.18181818181818182
+Ethanol,Benzene,0.0
+Ethanol,Aspirin,0.1111111111111111
+Ethanol,Caffeine,0.03333333333333333
+Acetic acid,Benzene,0.1111111111111111
+Acetic acid,Aspirin,0.24
+Acetic acid,Caffeine,0.06666666666666667
+Benzene,Aspirin,0.125
+Benzene,Caffeine,0.037037037037037035
+Aspirin,Caffeine,0.08888888888888889
